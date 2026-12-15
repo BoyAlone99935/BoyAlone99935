@@ -31,7 +31,7 @@ I'm currently expanding my backend development skills with PHP and Laravel.
 ## 💻 Technologies & Tools
 
 - **Languages:** JavaScript, PHP
-- **Frontend:** React.js, HTML, CSS
+- **Frontend:** React.js, next.js, HTML, CSS
 - **Backend:** Node.js, Express.js, Laravel
 - **Databases:** MongoDB, MySQL
 - **Core Skills:** REST APIs, Authentication, Authorization,
