@@ -1,78 +1,35 @@
+### Kingsley Chichebem
 
+Full-stack **Laravel & Livewire** engineer focused on clean backend architecture, background jobs, APIs, and calm production SaaS UI.
 
-<!--
-**BoyAlone99935/BoyAlone99935** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently building **[CADENCE](https://cadence.lat)** and available for contract / overflow Laravel & full-stack sprints.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Production Build
 
+**[CADENCE](https://cadence.lat)** — *Uptime Monitoring, Outbound Heartbeats & Branded Status Pages*
 
-# Hey, I'm a Full-Stack Developer 👋
+Built and shipped solo in Laravel + Livewire. Designed for developers running public APIs and private background scripts behind firewalls.
 
-I'm a Computer Science student and web developer who enjoys building
-practical applications, developing backend systems, and solving problems
-through code.
+- **1-minute HTTP & SSL monitoring** — HEAD-first probing with automatic 405 GET fallback, consecutive-failure guard, and 90-day uptime history.
+- **Outbound Heartbeats (Dead Man's Switch)** — `/start`, `/ping`, and `/fail` endpoints for private cron jobs, queues, and VPS scripts with zero open ports.
+- **Auto P95 Slow-Run Detection** — Hybrid manual ceiling or automatic 95th-percentile baseline across recent timed runs to catch latency degradation before crashes.
+- **Multi-Channel Alerting & Exact Downtime** — HTML-safe Telegram Bot webhooks, Discord, Slack, and Email notifications with exact recovery downtime calculation and incident deduplication.
+- **Branded Public Status Pages** — Custom logos, Obsidian/Porcelain themes, no-cache SVG badges, and a public CORS JSON status feed.
 
-I work with JavaScript technologies across the frontend and backend,
-building REST APIs, authentication systems, database integrations,
-and full-stack web applications.
+---
 
-I'm currently expanding my backend development skills with PHP and Laravel.
+#### Stack
 
-## 💻 Technologies & Tools
+- **Backend:** PHP, Laravel, Livewire, Eloquent, Queues & Schedulers, REST APIs
+- **Frontend:** Tailwind CSS, Alpine.js, JavaScript
+- **Data & Infra:** PostgreSQL, MySQL, Webhooks (Telegram / Discord / Slack), Linux, Render, Git
 
-- **Languages:** JavaScript, PHP
-- **Frontend:** React.js, next.js, HTML, CSS
-- **Backend:** Node.js, Express.js, Laravel
-- **Databases:** MongoDB, MySQL
-- **Core Skills:** REST APIs, Authentication, Authorization,
-  Middleware, Database Integration
-- **Tools:** Git, GitHub
+---
 
-## 🚀 Featured Project
+#### Connect
 
-### Headliner — Event & Ticketing Platform
-
-A full-stack event platform designed to help users discover events,
-explore event details, purchase tickets, and manage their bookings.
-
-**Key Features**
-- Event discovery and event details
-- Ticket purchasing and booking workflows
-- Authentication and protected routes
-- Backend APIs and database integration
-- Administrative interfaces for managing platform data
-
-**Technologies:** React, JavaScript, Node.js, Express.js, MongoDB
-
-🌐 [View Live Application](https://headliner.cloud/celebrity/olivia-rodrigo/)
-
-💻 [Explore My GitHub Repositories](https://github.com/BoyAlone99935)
-
-## 📚 Currently Learning
-
-- PHP and Laravel
-- Backend architecture and application design
-- Database management with MySQL
-- Testing, caching, queues, and background jobs
-
-## 🤝 What I'm Interested In
-
-- Backend development
-- REST API development and integration
-- Full-stack web applications
-- Database integration
-- Bug fixes, new features, and freelance development projects
-
-## 📫 Let's Connect
-
-- GitHub: [@BoyAlone99935](https://github.com/BoyAlone99935)
+- **Product:** [cadence.lat](https://cadence.lat)
+- **X (Twitter):** [@kingsleyxop](https://x.com/kingsleyxop)
+- **Email:** your@email.com
